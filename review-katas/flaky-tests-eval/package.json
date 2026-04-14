@@ -1,0 +1,9 @@
+{
+  "name": "flaky-tests-eval",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Intentionally flaky test fixture for CI flake-detection training and evaluation",
+  "scripts": {
+    "test": "node --test"
+  }
+}
